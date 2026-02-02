@@ -2,8 +2,8 @@
 
 <h3 class = "text-lg text-center font-medium py-2 "> Final amount </h3>
 
-<p> this the total amount of bills for each person ${d.toFixed(2)}</p>
-<p>this the total amount of bills inluding all tax and tips ${s.toFixed(2)}</p>
+<p> this the total amount of bills for each person:<b>  ${d.toFixed(2)}</b></p>
+<p>this the total amount of bills inluding all tax and tips:<b> ${s.toFixed(2)}</b></p>
 
 
 
