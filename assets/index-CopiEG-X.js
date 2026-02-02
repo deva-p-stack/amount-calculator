@@ -1,0 +1,11 @@
+(function(){const o=document.createElement("link").relList;if(o&&o.supports&&o.supports("modulepreload"))return;for(const e of document.querySelectorAll('link[rel="modulepreload"]'))r(e);new MutationObserver(e=>{for(const t of e)if(t.type==="childList")for(const l of t.addedNodes)l.tagName==="LINK"&&l.rel==="modulepreload"&&r(l)}).observe(document,{childList:!0,subtree:!0});function i(e){const t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin==="use-credentials"?t.credentials="include":e.crossOrigin==="anonymous"?t.credentials="omit":t.credentials="same-origin",t}function r(e){if(e.ep)return;e.ep=!0;const t=i(e);fetch(e.href,t)}})();document.addEventListener("DOMContentLoaded",function(){let n=document.querySelector(".darkbtn"),o=document.querySelector(".lightbtn");localStorage.theme==="dark"?(document.documentElement.classList.add("dark"),n.classList.add("hidden"),o.classList.remove("hidden")):(document.documentElement.classList.remove("dark"),n.classList.remove("hidden"),o.classList.add("hidden")),n.addEventListener("click",function(){document.documentElement.classList.add("dark"),n.classList.add("hidden"),o.classList.remove("hidden"),localStorage.theme="dark"}),o.addEventListener("click",function(){document.documentElement.classList.remove("dark"),n.classList.remove("hidden"),o.classList.add("hidden"),localStorage.theme="light"}),document.querySelector("#submit").addEventListener("click",function(){let r=parseFloat(document.querySelector("#tip").value),e=parseFloat(document.querySelector("#bill").value),t=parseFloat(document.querySelector("#tax").value),l=parseInt(document.querySelector("#split").value),u=e*t/100,m=e*r/100,s=u+m+e,d=s/l,c=document.createElement("p"),p=document.createElement("p");c.textContent=`Total amount include tax ${s.toFixed(2)}`,p.textContent=`Total amount for each person ${d.toFixed(2)}`,c.className="text-2xl text-red-500";let a=document.querySelector(".con");a.classList.remove("hidden"),a.innerHTML=`
+
+<h3 class = "text-lg text-center font-medium py-2 "> Final amount </h3>
+
+<p> this the total amount of bills for each person ${d.toFixed(2)}</p>
+<p>this the total amount of bills inluding all tax and tips ${s.toFixed(2)}</p>
+
+
+
+
+`})});
