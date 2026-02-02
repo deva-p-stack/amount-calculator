@@ -70,8 +70,8 @@ con.innerHTML =`
 
 <h3 class = "text-lg text-center font-medium py-2 "> Final amount </h3>
 
-<p> this the total amount of bills for each person ${totalSplit.toFixed(2)}</p>
-<p>this the total amount of bills inluding all tax and tips ${totalamount.toFixed(2)}</p>
+<p> this the total amount of bills for each person:<b>  ${totalSplit.toFixed(2)}</b></p>
+<p>this the total amount of bills inluding all tax and tips:<b> ${totalamount.toFixed(2)}</b></p>
 
 
 
